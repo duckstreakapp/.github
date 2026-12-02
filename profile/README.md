@@ -8,10 +8,10 @@
 </p>
 
 <p align="center">
-  <a href="https://www.instagram.com/duckstreak/"><img src="https://img.shields.io/badge/Instagram-@duckstreak-FBD008?style=for-the-badge&logo=instagram&logoColor=182031&labelColor=FFF8E1" alt="Instagram"></a>
-  <a href="https://www.tiktok.com/@duckstreakapp"><img src="https://img.shields.io/badge/TikTok-@duckstreakapp-FBD008?style=for-the-badge&logo=tiktok&logoColor=182031&labelColor=FFF8E1" alt="TikTok"></a>
-  <a href="https://www.youtube.com/@duckstreakapp"><img src="https://img.shields.io/badge/YouTube-@duckstreakapp-FBD008?style=for-the-badge&logo=youtube&logoColor=182031&labelColor=FFF8E1" alt="YouTube"></a>
-  <a href="https://www.facebook.com/people/DuckStreak/61595758097691/"><img src="https://img.shields.io/badge/Facebook-DuckStreak-FBD008?style=for-the-badge&logo=facebook&logoColor=182031&labelColor=FFF8E1" alt="Facebook"></a>
+  <a href="https://www.instagram.com/duckstreak/"><img src="https://img.shields.io/badge/Instagram-FBD008?style=for-the-badge&logo=instagram&logoColor=182031" alt="Instagram"></a>
+  <a href="https://www.tiktok.com/@duckstreakapp"><img src="https://img.shields.io/badge/TikTok-FBD008?style=for-the-badge&logo=tiktok&logoColor=182031" alt="TikTok"></a>
+  <a href="https://www.youtube.com/@duckstreakapp"><img src="https://img.shields.io/badge/YouTube-FBD008?style=for-the-badge&logo=youtube&logoColor=182031" alt="YouTube"></a>
+  <a href="https://www.facebook.com/people/DuckStreak/61595758097691/"><img src="https://img.shields.io/badge/Facebook-FBD008?style=for-the-badge&logo=facebook&logoColor=182031" alt="Facebook"></a>
 </p>
 
 ### 👀 Saw a reel and want its code? It's all here.

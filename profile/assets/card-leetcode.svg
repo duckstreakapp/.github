@@ -6,13 +6,13 @@
 </style></defs>
 <rect x="2" y="8" width="596" height="190" rx="24" fill="#182031"/>
 <rect x="2" y="2" width="596" height="190" rx="24" fill="#FFF8E1" stroke="#182031" stroke-width="3"/>
-<rect x="30" y="34" width="96" height="96" rx="22" fill="#FBD008" stroke="#182031" stroke-width="3"/>
-<g fill="none" stroke="#182031" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
-<path d="M64 62 l-16 20 16 20"/><path d="M92 62 l16 20 -16 20"/><path d="M84 58 l-12 48"/></g>
-<text class="t" x="152" y="76" font-size="40">leetcode</text>
-<text class="s" x="152" y="112" font-size="21">The solutions from our daily episodes,</text>
-<text class="s" x="152" y="140" font-size="21">each with its idea and its cost.</text>
-<rect x="152" y="152" width="254" height="30" rx="15" fill="#182031"/>
-<text class="m" x="166" y="173" font-size="17" fill="#FBD008" style="fill:#FBD008">one folder per problem</text>
-<text class="t" x="548" y="84" font-size="40">→</text>
+<rect x="30" y="48" width="96" height="96" rx="22" fill="#FBD008" stroke="#182031" stroke-width="3"/>
+<g transform="translate(0 14)"><g fill="none" stroke="#182031" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+<path d="M64 62 l-16 20 16 20"/><path d="M92 62 l16 20 -16 20"/><path d="M84 58 l-12 48"/></g></g>
+<text class="t" x="152" y="62" font-size="40">leetcode</text>
+<text class="s" x="152" y="96" font-size="21">The solutions from our daily episodes,</text>
+<text class="s" x="152" y="124" font-size="21">each with its idea and its cost.</text>
+<rect x="152" y="136" width="254" height="30" rx="15" fill="#182031"/>
+<text class="m" x="166" y="157" font-size="17" fill="#FBD008" style="fill:#FBD008">one folder per problem</text>
+<text class="t" x="548" y="110" font-size="40">→</text>
 </svg>
